@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<components origin="yourcompanyname" version="0.8">
+  <component type="desktop">
+    <id>com.github.b0b9.color_editor</id>
+    <pkgname>color_editor</pkgname>
+    <name>Color Editor</name>
+    <summary>A editor where you can make color and save the as .col files.</summary>
+    <summary xml:lang="bg">Редактор за цветове</summary>
+    <developer_name>Bobogames</developer_name>
+    <description><p>A editor where you can make color and save the as .col files.</p><p>para</p><p>para</p></description>
+    <icon type="cached" height="64" width="64">com.github.b0b9.color_editor.png</icon>
+    <icon type="cached" height="128" width="128">com.github.b0b9.color_editor.png</icon>
+    <keywords>
+      <keyword>.col</keyword>
+      <keyword>bobo</keyword>
+      <keyword>bobogames</keyword>
+      <keyword>color</keyword>
+      <keyword>color editor</keyword>
+      <keyword>usefull</keyword>
+    </keywords>
+    <kudos>
+      <kudo>HiDpiIcon</kudo>
+    </kudos>
+    <mimetypes>
+      <mimetype>application/x-color</mimetype>
+    </mimetypes>
+    <project_license>GPL-3.0+</project_license>
+    <url type="homepage">https://bobogames.net/tools/</url>
+    <screenshots>
+      <screenshot type="default">
+        <caption>The color blue</caption>
+        <image type="source">https://bobogames.net/images/blue.png</image>
+      </screenshot>
+      <screenshot>
+        <caption>The color green</caption>
+        <image type="source">https://bobogames.net/images/green.png</image>
+      </screenshot>
+      <screenshot>
+        <caption>The color red</caption>
+        <image type="source">https://bobogames.net/images/red.png</image>
+      </screenshot>
+    </screenshots>
+    <content_rating type="oars-1.1"/>
+    <releases>
+      <release timestamp="1774656000" version="1.0.1">
+        <url type="details">https://bobogames.net/tools/</url>
+        <description><p>I dont know what to put here.</p><ul><li>Placeholder</li></ul></description>
+      </release>
+    </releases>
+    <provides>
+      <binary>color_editor</binary>
+      <id>color_editor.desktop</id>
+    </provides>
+    <launchable type="desktop-id">color_editor.desktop</launchable>
+  </component>
+</components>
